@@ -19,8 +19,7 @@ Sitio web interactivo tipo **Single Page Application (SPA)** diseñado y constru
   * Menú hamburguesa fluido y accesible con atributos ARIA para dispositivos móviles y tabletas.
   * Cuadrículas dinámicas construidas con **CSS Grid** y componentes alineados con **Flexbox**.
 * **🚀 Exhibición de Proyectos de Alto Impacto:**
-  * Tarjeta técnica de **ALIMOP (Marketplace de Alimentos)** con resumen arquitectónico, desglose de aportes clave, badges de tecnologías y enlace directo al repositorio de código fuente.
-  * Ranura modular preparada para la integración de futuros desarrollos móviles y web.
+  * Tarjetas técnicas de **SADYA** (Marketplace social con React 19 + PostGIS), **ALIMOP** (E-commerce Full-Stack con JWT e ImageKit) y **GymSync** (App móvil nativa Android en Kotlin + Firebase + n8n), con desglose de arquitectura, badges de tecnologías y enlaces directos a GitHub.
 * **📄 Centro de Descarga de Currículums:**
   * Acceso directo a ambas versiones de la hoja de vida (**PDF ATS** y **PDF Visual / Normal**).
 * **⚡ Interactividad Nativa (JavaScript ES6+):**
@@ -47,6 +46,7 @@ Este portafolio se conecta y complementa directamente con el ecosistema de proye
 
 | Proyecto / Recurso | Tipo | Descripción Técnica | Repositorio |
 |---|---|---|---|
+| **SADYA** | Aplicación Web Full-Stack | Marketplace de seguridad alimentaria multi-rol con React 19, Vite 8, Tailwind CSS 4, Express 5, PostgreSQL + PostGIS, Twilio SMS OTP y Nodemailer. | [juandirodriguezy/Pagina-SADYA](https://github.com/juandirodriguezy/Pagina-SADYA) |
 | **ALIMOP** | Aplicación Web Full-Stack | Marketplace de alimentos con React 18, Vite, Node.js, Express, PostgreSQL, JWT, ImageKit CDN y pruebas automatizadas con Jest. | [juandirodriguezy/ALIMOP](https://github.com/juandirodriguezy/ALIMOP) |
 | **GymSync** | Aplicación Móvil Android | App nativa en Kotlin con arquitectura MVVM, Cloud Firestore en tiempo real, Firebase Auth, orquestación por eventos con n8n y Make.com. | [juandirodriguezy/GymSync](https://github.com/juandirodriguezy/GymSync) |
 | **CV-ATS** | Hoja de Vida Optimizada | Currículum estructurado en una sola columna con HTML semántico puro, diseñado para superar filtros automáticos de contratación. | [juandirodriguezy/CV-ATS](https://github.com/juandirodriguezy/CV-ATS) |
@@ -75,7 +75,9 @@ Portafolio Web/
 │   └── main.js             # Lógica del menú móvil, ScrollSpy y copiado al portapapeles
 ├── img/
 │   ├── Foto Perfil.jpg     # Fotografía profesional de perfil
+│   ├── sadya-logo.svg      # Logotipo vectorial del proyecto SADYA
 │   ├── alimop-logo.png     # Logotipo oficial del proyecto ALIMOP
+│   ├── gymsync-logo.webp   # Logotipo oficial de la aplicación GymSync
 │   └── favicon.svg         # Favicon vectorial monograma JR
 ├── docs/
 │   ├── Hoja de Vida en Formato ATS.pdf   # Versión descargable para sistemas ATS
