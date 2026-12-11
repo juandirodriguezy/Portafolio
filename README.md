@@ -83,8 +83,9 @@ Portafolio Web/
 │   ├── gymsync-logo.webp   # Logotipo oficial de la aplicación GymSync
 │   └── favicon.svg         # Favicon vectorial monograma JR
 ├── docs/
-│   ├── Hoja de Vida en Formato ATS.pdf   # Versión descargable para sistemas ATS
-│   └── Hoja de Vida (Normal).pdf         # Versión descargable visual / tradicional
+│   ├── Hoja de Vida en Formato ATS.pdf       # Versión descargable para sistemas ATS
+│   ├── Hoja de Vida (Normal).pdf             # Versión descargable visual / tradicional
+│   └── AWS_Cloud_Essentials_Certificate.pdf  # Certificado de finalización AWS Cloud Essentials
 └── README.md               # Documentación técnica del proyecto
 ```
 

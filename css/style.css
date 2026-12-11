@@ -882,6 +882,55 @@ a:hover {
     width: 100%;
 }
 
+/* Certificado de Formación Complementaria */
+.cert-card {
+    max-width: 900px;
+    margin: 28px auto 0;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: var(--transition);
+}
+
+.cert-card:hover {
+    border-color: var(--accent-cyan);
+    box-shadow: var(--shadow-card);
+}
+
+.cert-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.cert-tag {
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    color: var(--accent-cyan);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.cert-info h3 {
+    font-size: 16.5px;
+    color: var(--text-white);
+}
+
+.cert-info p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.cert-btn {
+    flex-shrink: 0;
+}
+
 /* ==========================================================================
    Sección Contacto
    ========================================================================== */
@@ -1152,6 +1201,16 @@ a:hover {
         right: auto;
         bottom: auto;
         left: auto;
+    }
+
+    .cert-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .cert-btn {
+        width: 100%;
     }
 }
 
