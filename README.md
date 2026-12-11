@@ -2,6 +2,9 @@
 
 Sitio web interactivo tipo **Single Page Application (SPA)** diseñado y construido con **HTML5 semántico, CSS3 moderno y JavaScript vanilla**. Actúa como centro de presentación profesional para exhibir proyectos de software, stack tecnológico, currículums descargables y canales directos de contacto.
 
+🌐 **Sitio en vivo:** [juandirodriguezy.github.io/Portafolio](https://juandirodriguezy.github.io/Portafolio/)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=flat-square&logo=githubpages&logoColor=white)](https://juandirodriguezy.github.io/Portafolio/)
 [![HTML5](https://img.shields.io/badge/HTML5-Semántico-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-Modern_Grid_%26_Flexbox-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
@@ -95,3 +98,4 @@ Portafolio Web/
 * 💬 WhatsApp: [+57 310 669 0137](https://wa.me/573106690137)
 * 💼 [LinkedIn](https://www.linkedin.com/in/juan-rodriguez-3b2589450)
 * 💻 [GitHub](https://github.com/juandirodriguezy)
+* 🌐 [Portafolio Web](https://juandirodriguezy.github.io/Portafolio/)
